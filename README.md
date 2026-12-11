@@ -14,11 +14,11 @@ x install gaze
 
 ## Code insight
 
-Total: **3,266** lines of code across **40** files in the top 5 languages.
+Total: **3,276** lines of code across **40** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,958 | 767 | 543 | 28 |
+| Go | 2,968 | 789 | 543 | 28 |
 | Sh | 191 | 8 | 57 | 6 |
 | Yaml | 46 | 1 | 1 | 2 |
 | Makefile | 43 | 0 | 1 | 1 |
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 2 · **Open PRs**: 3 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 316
+- **Releases**: 26 · **Merged PRs**: 2 · **Open PRs**: 3 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 317
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-11 | 0 | 0 | 1 | 0 | 0 | 2 |
-| 90d | 2026-09-11 | 0 | 0 | 1 | 0 | 0 | 2 |
-| last180d | 2026-06-13 | 0 | 0 | 1 | 0 | 0 | 3 |
-| 360d | 2025-12-15 | 0 | 0 | 1 | 0 | 0 | 3 |
-| last720d | 2024-12-20 | 2 | 1 | 1 | 0 | 0 | 54 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 2 |
+| last60d | 2026-10-12 | 0 | 0 | 1 | 0 | 0 | 3 |
+| 90d | 2026-09-12 | 0 | 0 | 1 | 0 | 0 | 3 |
+| last180d | 2026-06-14 | 0 | 0 | 1 | 0 | 0 | 4 |
+| 360d | 2025-12-16 | 0 | 0 | 1 | 0 | 0 | 4 |
+| last720d | 2024-12-21 | 2 | 1 | 1 | 0 | 0 | 55 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for gaze lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:15:16Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T14:50:51Z._
