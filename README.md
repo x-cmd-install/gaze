@@ -14,14 +14,14 @@ x install gaze
 
 ## Code insight
 
-Total: **3,276** lines of code across **40** files in the top 5 languages.
+Total: **4,541** lines of code across **43** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 2,968 | 789 | 543 | 28 |
-| Sh | 191 | 8 | 57 | 6 |
+| Go | 4,188 | 1,440 | 627 | 30 |
+| Sh | 232 | 11 | 73 | 7 |
+| Makefile | 47 | 0 | 1 | 1 |
 | Yaml | 46 | 1 | 1 | 2 |
-| Makefile | 43 | 0 | 1 | 1 |
 | Ruby | 13 | 0 | 4 | 3 |
 
 ## OpenSSF Scorecard
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.2.1` (2025-02-17)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-12
 - **Assets in release**: 5
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 26 · **Merged PRs**: 2 · **Open PRs**: 3 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 317
+- **Releases**: 26 · **Merged PRs**: 3 · **Open PRs**: 2 · **Closed issues**: 5 · **Open issues**: 0 · **Commits**: 324
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 2 |
-| last60d | 2026-10-12 | 0 | 0 | 1 | 0 | 0 | 3 |
-| 90d | 2026-09-12 | 0 | 0 | 1 | 0 | 0 | 3 |
-| last180d | 2026-06-14 | 0 | 0 | 1 | 0 | 0 | 4 |
-| 360d | 2025-12-16 | 0 | 0 | 1 | 0 | 0 | 4 |
-| last720d | 2024-12-21 | 2 | 1 | 1 | 0 | 0 | 55 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 0 | 7 |
+| last60d | 2026-10-13 | 0 | 1 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-13 | 0 | 1 | 0 | 0 | 0 | 9 |
+| last180d | 2026-06-15 | 0 | 1 | 0 | 0 | 0 | 10 |
+| 360d | 2025-12-17 | 0 | 1 | 0 | 0 | 0 | 10 |
+| last720d | 2024-12-22 | 2 | 2 | 0 | 0 | 0 | 62 |
 
 ## Release assets
 
@@ -74,14 +74,6 @@ Lowest-scoring checks:
 | [gaze_windows_v1.2.1.zip](https://github.com/wtetsu/gaze/releases/download/v1.2.1/gaze_windows_v1.2.1.zip) | 1.5 MiB | `native/win/x64` |
 | [license.zip](https://github.com/wtetsu/gaze/releases/download/v1.2.1/license.zip) | 14.0 KiB | `other` |
 
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/gaze). **1** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.2.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for gaze lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gaze` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +83,4 @@ Install metadata for gaze lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:50:51Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:39:23Z._
