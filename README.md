@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 0 | 0 | 0 | 11 |
-| last60d | 2026-10-27 | 0 | 1 | 0 | 0 | 0 | 12 |
-| 90d | 2026-09-27 | 0 | 1 | 0 | 0 | 0 | 13 |
-| last180d | 2026-06-29 | 0 | 1 | 0 | 0 | 0 | 14 |
-| 360d | 2025-12-31 | 0 | 1 | 0 | 0 | 0 | 14 |
-| last720d | 2025-01-05 | 2 | 2 | 0 | 0 | 0 | 66 |
+| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-30 | 0 | 1 | 0 | 0 | 0 | 11 |
+| 90d | 2026-09-30 | 0 | 1 | 0 | 0 | 0 | 13 |
+| last180d | 2026-07-02 | 0 | 1 | 0 | 0 | 0 | 14 |
+| 360d | 2026-01-03 | 0 | 1 | 0 | 0 | 0 | 14 |
+| last720d | 2025-01-08 | 2 | 2 | 0 | 0 | 0 | 66 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for gaze lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:37:56Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:55:09Z._
