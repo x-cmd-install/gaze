@@ -51,18 +51,18 @@ x install gaze
 
 ## 累计统计
 
-- **发布数**: 26 · **已合并 PR**: 3 · **开放 PR**: 2 · **已关闭 issue**: 5 · **开放 issue**: 0 · **提交数**: 328
+- **发布数**: 26 · **已合并 PR**: 3 · **开放 PR**: 4 · **已关闭 issue**: 5 · **开放 issue**: 0 · **提交数**: 328
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 11 |
-| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 11 |
-| 90d | 2026-10-03 | 0 | 1 | 0 | 0 | 0 | 13 |
-| last180d | 2026-07-05 | 0 | 1 | 0 | 0 | 0 | 14 |
-| 360d | 2026-01-06 | 0 | 1 | 0 | 0 | 0 | 14 |
-| last720d | 2025-01-11 | 2 | 2 | 0 | 0 | 0 | 66 |
+| 30d | 2026-12-03 | 0 | 0 | 2 | 0 | 0 | 11 |
+| last60d | 2026-11-03 | 0 | 0 | 2 | 0 | 0 | 11 |
+| 90d | 2026-10-04 | 0 | 1 | 2 | 0 | 0 | 13 |
+| last180d | 2026-07-06 | 0 | 1 | 2 | 0 | 0 | 14 |
+| 360d | 2026-01-07 | 0 | 1 | 2 | 0 | 0 | 14 |
+| last720d | 2025-01-12 | 2 | 2 | 2 | 0 | 0 | 66 |
 
 ## Release 资产
 
@@ -74,6 +74,14 @@ x install gaze
 | [gaze_windows_v1.2.1.zip](https://github.com/wtetsu/gaze/releases/download/v1.2.1/gaze_windows_v1.2.1.zip) | 1.5 MiB | `native/win/x64` |
 | [license.zip](https://github.com/wtetsu/gaze/releases/download/v1.2.1/license.zip) | 14.0 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/gaze) 上共有 **6** 个发行版报告此项目。**1** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `1.2.1` | ✅ latest |
+
 ## 改进这些数据
 
 gaze 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gaze` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -83,4 +91,4 @@ gaze 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T06:29:58Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T05:51:08Z._
